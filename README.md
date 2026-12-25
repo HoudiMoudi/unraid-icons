@@ -12,6 +12,7 @@ login. This repository is public for that reason only: it holds nothing but thes
 | pgs-ocr2-worker | `https://raw.githubusercontent.com/HoudiMoudi/unraid-icons/main/pgs-ocr2-worker.png` |
 | ai-subtitle-translator | `https://raw.githubusercontent.com/HoudiMoudi/unraid-icons/main/ai-subtitle-translator.png` |
 | faemily | `https://raw.githubusercontent.com/HoudiMoudi/unraid-icons/main/faemily.png` |
+| actual-http-api | `https://raw.githubusercontent.com/HoudiMoudi/unraid-icons/main/actual-http-api.png` |
 
 ## Adding an icon
 
